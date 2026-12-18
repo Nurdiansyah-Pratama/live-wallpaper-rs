@@ -1,0 +1,6 @@
+/target
+Cargo.lock.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
