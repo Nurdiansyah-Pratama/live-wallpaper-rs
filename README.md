@@ -59,7 +59,7 @@ cargo build --release --workspace
 ### Install to Windows
 
 ```powershell
-# Install to %LOCALAPPDATA%\Programs\LiveWallpaper + Start Menu shortcuts
+# Install to %LOCALAPPDATA%\Programs\LiveWallpaper + Windows Search / Start Menu / Installed Apps registration
 powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1
 
 # Optional flags:
@@ -68,6 +68,8 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1
 #   -Launch     Start wallpaper_daemon.exe immediately after install
 powershell -ExecutionPolicy Bypass -File .\scripts\install.ps1 -Autostart -Launch
 ```
+
+After installation, you can launch **Live Wallpaper** directly from **Windows Search** (`Win` -> type `Live Wallpaper`), **Start Menu**, or **`Win+R`** -> `livewallpaper`.
 
 ### Uninstall
 
